@@ -10,10 +10,6 @@ Accurate Aiming, автор Stentorious, nexusmods.com/starfield/mods/5558
   AccurateADS.esm.fprd
 All Vehicles Have Storage, автор StaticMeth0d, nexusmods.com/starfield/mods/13993
   AllVehiclesHaveStorage.esm.fprd
-Ammo Framework - Ammo Framework 1.05, автор 510deshawn, nexusmods.com/starfield/mods/12296
-  AmmoFramework.esm.fprd
-Bedlam - Dungeon Randomizer - Bedlam, автор Gothos25, nexusmods.com/starfield/mods/10717
-  Bedlam.esm.fprd
 Bedlam Patches - Bedlam Clutter Patch, автор Kilonova24, nexusmods.com/starfield/mods/17802
   BedlamClutterPatch.esm.fprd
 Crimson X - Clothing Jackets Glasses Masks Belts Gloves Gear - ZBB - CrimsonX (ZBB), автор ZoNE79, nexusmods.com/starfield/mods/9097
@@ -34,8 +30,6 @@ Flashy(JoeR) - These Are The Voyages, автор FlashyJoer, nexusmods.com/starf
   Flashy_TATV.esm.fprd
 Hjalmere's Aquariums, автор Hjalmere, nexusmods.com/starfield/mods/10877
   HjalmereAquariums.esm.fprd
-Immersive Landing Ramps, автор skinnypig2, nexusmods.com/starfield/mods/8093
-  SP2_ImmersiveLandingRamps.esm.fprd
 Improved Follower Behavior, автор Deebz96, nexusmods.com/starfield/mods/9510
   ImprovedFollowerBehavior.esm.fprd
 kine's Armada Skin Pack Repository - kine's Heavy Miner Skin Pack   V1.000, автор kinesthesia, nexusmods.com/starfield/mods/16342
