@@ -428,6 +428,9 @@ Places Of Intrigue- GRiNDTerra POI - GrindTerralocations, автор ItsmePaulie
 POI - Abandoned UC Radar Station, автор H0LZ_Stamm, nexusmods.com/starfield/mods/14146
   H0LZPOIExpansion.esm.fprd
 
+PoI Faction Diversity, автор Galle, nexusmods.com/starfield/mods/7246
+  PoINPCDiversity.esm.fprd
+
 POI Variations - No More Duplicates - poi_variations_shuffle, автор PlatinumPoster, nexusmods.com/starfield/mods/10825
   poi_variations_shuffle.esm.fprd
 
@@ -576,6 +579,9 @@ The Cheat Terminal gir489 Edition, автор gir489, nexusmods.com/starfield/mo
 
 The Lodge Improved, автор DownfallNemesis, nexusmods.com/starfield/mods/14045
   DWN_TheLodgeImproved.esm.fprd
+
+The Pumpkin Protocol, автор NatCatCute_Deman445_mayonaiselady, nexusmods.com/starfield/mods/13047
+  NCCPumpkinFacility.esm.fprd
 
 The Sword - theSword, автор 7Ramhat, nexusmods.com/starfield/mods/10510
   theSword.esm.fprd
